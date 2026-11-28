@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAJU — Statistical Atlas of Indonesia</title>
+<meta name="description" content="An independent atlas of Indonesia's statistics: population, economy, trade, society and 38 provinces, 1960–2025.">
+<meta name="theme-color" content="#17211f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317211f'/%3E%3Crect x='7' y='7' width='10' height='18' fill='%23ad3f28'/%3E%3Crect x='19' y='13' width='6' height='12' fill='%23f4eee1'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="mast">
+  <div class="mast__bar">
+    <a class="brand" href="#/" aria-label="LAJU home"><span class="brand__mark" aria-hidden="true"></span>LAJU<span class="brand__sub">Statistical atlas of Indonesia</span></a>
+    <button class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="nav">Sections</button>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#/">Overview</a>
+      <a href="#/population">Population</a>
+      <a href="#/economy">Economy</a>
+      <a href="#/trade">Trade</a>
+      <a href="#/society">Society</a>
+      <a href="#/regions">Regions</a>
+      <a href="#/explore">Explorer</a>
+      <a href="#/method">Method</a>
+    </nav>
+  </div>
+  <div class="ticker" aria-label="Latest national readings">
+    <div class="ticker__row" id="ticker"></div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h3>LAJU</h3>
+      <p>A statistical atlas of Indonesia: population, national accounts, trade, household welfare and the 38 provinces, drawn from official releases and held entirely in this site's own files.</p>
+      <p class="small">No trackers, no network calls. Every figure on the site traces to a source and a year on the <a href="#/method">method page</a>.</p>
+    </div>
+    <div>
+      <h3>Sections</h3>
+      <ul>
+        <li><a href="#/population">Population &amp; society</a></li>
+        <li><a href="#/economy">Economy &amp; prices</a></li>
+        <li><a href="#/trade">Trade &amp; investment</a></li>
+        <li><a href="#/regions">The 38 provinces</a></li>
+        <li><a href="#/explore">Indicator explorer</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Sources</h3>
+      <ul>
+        <li>BPS — Statistics Indonesia</li>
+        <li>World Bank Open Data</li>
+        <li>Bank Indonesia</li>
+        <li>Ministry of Finance</li>
+        <li>UNDP Human Development Reports</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Edition</h3>
+      <ul>
+        <li>2026.1 · built November 2026</li>
+        <li>Data vintage: 2025</li>
+        <li>Text and charts: LAJU</li>
+        <li>Code licence: MIT</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot__base">
+    <span>© 2026 LAJU. An independent presentation of public statistics; not an official BPS publication.</span>
+    <span>Figures are rounded as their source publishes them. Compare years, not decimals.</span>
+  </div>
+</footer>
+
+<noscript><div class="wrap" style="padding:24px 0"><p><strong>This atlas draws its charts with JavaScript.</strong> Every figure it plots is also published in the tables on the <a href="#/explore">Explorer</a> page.</p></div></noscript>
+</body>
+</html>
